@@ -6,7 +6,7 @@
 
 一个交互式量子门可视化工具，帮助理解量子计算中的单量子比特门和多量子比特门操作。
 
-[在线演示](https://YOUR_USERNAME.github.io/Quantum-Visualization-Tool/) | [报告问题](https://github.com/YOUR_USERNAME/Quantum-Visualization-Tool/issues)
+[在线演示](https://eithansolace.github.io/Quantum-Visualization-Tool/) | [报告问题](https://github.com/eithansolace/Quantum-Visualization-Tool/issues)
 
 </div>
 
