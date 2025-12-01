@@ -1,0 +1,5 @@
+{
+  "name": "量子门可视化工具",
+  "description": "一个交互式的教育工具，用于在布洛赫球面上可视化量子门（H、X、Z 等）。",
+  "requestFramePermissions": []
+}
